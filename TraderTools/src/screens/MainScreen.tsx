@@ -3,7 +3,9 @@ import LotCalculator from "../components/LotCalculator";
 const MainScreen = () => {
   return (
     <>
-      <div className="">THis is the Main screen</div>
+      <div className="bg-red-500 text-white text-center">
+        This Site is Still Development. There May be some inconsistency
+      </div>
 
       <div className="main-screen-container md:flex">
         <div className="left-container border-2 w-full h-60 md:w-[20rem] md:h-screen">

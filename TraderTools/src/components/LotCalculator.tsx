@@ -253,20 +253,23 @@ const LotCalculator = () => {
           </div>
         </div>
         <div className="text-center text-xl font-bold">Option Chain</div>
+        {/* Mobile */}
         <iframe
           width="350"
           height="560"
           src="https://iframe.quantsapp.com/option-chain/NIFTY"
           sandbox="allow-scripts allow-same-origin allow-forms"
-          className="m-auto xl:hidden"
-        ></iframe>
+          className="block m-auto md:hidden"
+        />
+
+        {/* Tablet and Desktop */}
         <iframe
           width="800"
           height="560"
           src="https://iframe.quantsapp.com/option-chain/NIFTY"
           sandbox="allow-scripts allow-same-origin allow-forms"
-          className="m-auto sm:hidden"
-        ></iframe>
+          className="hidden m-auto md:block"
+        />
       </div>
     </>
   );

@@ -127,6 +127,7 @@ const LotCalculator = () => {
                 <input
                   className="border bg-white w-70 px-2"
                   type="text"
+                  inputMode="decimal"
                   name="stoploss-field"
                   id="stoploss-field"
                   value={tradeData.sl}
@@ -141,6 +142,7 @@ const LotCalculator = () => {
                 <input
                   className="border bg-white w-70 px-2"
                   type="text"
+                  inputMode="decimal"
                   name="risk-amount-field"
                   id="risk-amount-field"
                   value={tradeData.riskAmount}
@@ -155,6 +157,7 @@ const LotCalculator = () => {
                 <input
                   className="border bg-white w-70 px-2"
                   type="text"
+                  inputMode="decimal"
                   name="lot-size-field"
                   id="lot-size-field"
                   value={tradeData.lotSize}
